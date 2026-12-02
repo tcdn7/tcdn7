@@ -23,10 +23,9 @@ _Junior Data Analyst & Aspiring Data Scientist · Healthcare & Sports Background
 
 I’m a healthcare professional transitioning into **Data Science** and **Analytics**, combining 5+ years of experience in **nursing, hospital management, and statistics** with a strong analytical mindset.  
 I enjoy turning messy real-world data into **clear insights and decisions**.
-
-- 🎓 BSc in Nursing · Istanbul University, Florence Nightingale Faculty of Nursing (2020)  
+ 
 - 🏥 Experience in hospital revenue & statistics departments  
-- ⚽ 8+ years as a football referee, used to making fast, data-driven decisions under pressure  
+- ⚽ 9+ years as a football referee, used to making fast, data-driven decisions under pressure  
 
 ---
 
@@ -66,45 +65,6 @@ I enjoy turning messy real-world data into **clear insights and decisions**.
 - **Python stack:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow, Keras  
 - **Data tools:** Jupyter Notebook, Power BI, Excel  
 - **Dev tools:** Git, GitHub, VS Code, Terminal  
-
----
-
-### 🎓 Digital Badges (Credly)
-
-- **IBM Badge 1 – [Data Science Orientation]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/earner/earned/badge/6399acd4-8470-4dec-884a-37e842e4e852)
-
-- **IBM Badge 2 – [Tools for Data Science V2]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/earner/earned/badge/a51fdd7d-1aea-4242-be9e-c645f4329df1)
-
-- **IBM Badge 3 – [Data Science Methodology]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/earner/earned/badge/93eab887-0f19-44dd-a16c-b781a139d042)
-
-- **IBM Badge 4 – [Python for Data Science and AI]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/earner/earned/badge/ef02256e-cea2-427e-8372-c6cc8e7b50de)
-
-- **IBM Badge 5 – [Python Project for Data Science]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/badges/3bd500d0-35e5-44aa-aef0-271521967636)
-
-- **IBM Badge 6 – [Databases and SQL for Data Science with Python]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/badges/596c36f6-a8bc-4fdc-a636-f61ed9fd2c3f)
-
-- **IBM Badge 7 – [Data Analysis with Python]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/badges/91ffd347-c3a7-41f6-93fd-5fd89af14f1c)
-
-- **IBM Badge 8 – [Data Visualization with Python]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/badges/261b487f-4711-4b3a-9179-9345b6cc9f6c)
-
-- **IBM Badge 9 – [Machine Learning with Python]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/badges/02bce854-e504-4b95-a6f0-f3584bbabd1e)  
-
-- **IBM Badge 10 – [Applied Data Science Capstone]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/badges/d4c90e13-59f5-434f-bda5-05a1af51739a)
-
-- **IBM Badge 11 – [Generative AI: Elevate Your Data Science Career]**  
-  _Issued by IBM · Verified via_ [Credly](https://www.credly.com/badges/b5e6328b-b2ec-40c7-89f5-c8d626c7007f)
-
-➡️ All badges: [My Credly profile](https://www.credly.com/users/tacdin-ozmen)
 
 ---
 
